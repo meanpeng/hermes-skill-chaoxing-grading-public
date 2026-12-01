@@ -1,0 +1,80 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Cookies (敏感信息)
+*_cookies*.txt
+*_cookies*.json
+
+# 作业文件（大文件）
+*.zip
+*.docx
+*.doc
+*.pdf
+
+# 本地抓取/批改材料（含学生信息）
+work/
+prepared-*/
+
+# 统一工作目录（下载、解压、生成的临时文件）
+workspace/
+
+# 旧的工作目录（已废弃，保留以防万一）
+exam-materials/
+exam_materials/
+
+
+# Never track student data or local grading state.
+/prepared/
+# Legacy default of the standalone ZIP extractor.
+/output_dir/
+/scores/
+/results/
+/packets/
+/tasks/
+/.omx/
+*.csv
+*.jsonl
+cx_cookies*.txt
+cx_cookies*.json
+.env
+.env.*
+!.env.example
